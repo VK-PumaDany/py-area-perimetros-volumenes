@@ -62,6 +62,7 @@ class CalcularAreas:
 
     def segun_su_apotema_y_lados(self, lados, apotema):
         print("Área: ", (lados * apotema) / 2, self.medida)
+        return (lados * apotema) / 2
 
     def trapecio(self, base_mayor, base_menor, altura):
         print(
@@ -69,6 +70,9 @@ class CalcularAreas:
             ((base_mayor + base_menor) / 2) * altura,
             self.medida,
         )
+
+
+areas = CalcularAreas()
 
 
 class CalcularVolumenes:
@@ -83,16 +87,32 @@ class CalcularVolumenes:
         )
 
     def esfera(self, radio):
-        print("Volumen de la esfera: ", (4 / 3) * (PI * (radio**3)))
+        print(
+            "Volumen de la esfera: ",
+            (4 / 3) * (PI * (radio**3)),
+            self.medida,
+        )
 
     def cono(self, radio, altura):
-        print("Volumen del cono: ", (1 / 3) * (PI * (radio**2) * altura))
+        print(
+            "Volumen del cono: ",
+            (1 / 3) * (PI * (radio**2) * altura),
+            self.medida,
+        )
 
     def piramide(self, apotema, altura):
-        print("Volumen del pirámide: ", (1 / 3) * ((apotema**2) * altura))
+        print(
+            "Volumen del pirámide: ",
+            (1 / 3) * ((apotema**2) * altura),
+            self.medida,
+        )
 
     def cilindro(self, radio, altura):
-        print("Área cilindro: ", (PI * (radio**2) * altura))
+        print(
+            "Área cilindro: ",
+            (PI * (radio**2) * altura),
+            self.medida,
+        )
 
     def paralelepido(
         self,
@@ -100,6 +120,10 @@ class CalcularVolumenes:
         apotema,
         altura,
     ):
-        areas = CalcularAreas()
-        areaParelelepido = CalcularAreas.segun_su_apotema_y_lados(areas, lados, apotema)
-        print("Área paralelepido: ", (areaParelelepido * altura))
+        areaParelelepido = areas.segun_su_apotema_y_lados(lados, apotema)
+        print(
+            "Área paralelepido: ",
+            (areaParelelepido * altura),
+            self.medida,
+        )
+        print("\n")

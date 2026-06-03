@@ -1,3 +1,15 @@
 from perimetro_area_volumenes import CalcularVolumenes
 
-hallarValumen = CalcularVolumenes()
+hallarVolumen = CalcularVolumenes()
+print("\n")
+hallarVolumen.cubo(5)
+print("\n")
+hallarVolumen.cilindro(5, 8)
+print("\n")
+hallarVolumen.cono(4, 9)
+print("\n")
+hallarVolumen.esfera(12)
+print("\n")
+hallarVolumen.piramide(3, 6)
+print("\n")
+hallarVolumen.paralelepido(5, 4, 12)
