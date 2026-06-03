@@ -73,6 +73,6 @@ class CalcularAreas:
         )
 
 
-class CalcularVolumens:
+class CalcularVolumenes:
     def __init__(self, medida: str = "cm³"):
         self.medida = medida
