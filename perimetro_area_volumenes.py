@@ -1,5 +1,3 @@
-import math
-
 PI = 3.1416  # math.pi
 
 
@@ -57,7 +55,7 @@ class CalcularAreas:
         print("Área del triángulo: ", (base * altura) / 2, self.medida)
 
     def circulo(self, radio):
-        print("Área de un circulo: ", PI * (radio**radio), self.medida)
+        print("Área de un circulo: ", PI * (radio**2), self.medida)
 
     def rombo(self, diagonal_mayor, diagonal_menor):
         print("Área rombo: ", (diagonal_mayor * diagonal_menor) / 2, self.medida)
@@ -76,3 +74,32 @@ class CalcularAreas:
 class CalcularVolumenes:
     def __init__(self, medida: str = "cm³"):
         self.medida = medida
+
+    def cubo(self, area: int):
+        print(
+            "Volumen del cubo: ",
+            area**3,
+            self.medida,
+        )
+
+    def esfera(self, radio):
+        print("Volumen de la esfera: ", (4 / 3) * (PI * (radio**3)))
+
+    def cono(self, radio, altura):
+        print("Volumen del cono: ", (1 / 3) * (PI * (radio**2) * altura))
+
+    def piramide(self, apotema, altura):
+        print("Volumen del pirámide: ", (1 / 3) * ((apotema**2) * altura))
+
+    def cilindro(self, radio, altura):
+        print("Área cilindro: ", (PI * (radio**2) * altura))
+
+    def paralelepido(
+        self,
+        lados,
+        apotema,
+        altura,
+    ):
+        areas = CalcularAreas()
+        areaParelelepido = CalcularAreas.segun_su_apotema_y_lados(areas, lados, apotema)
+        print("Área paralelepido: ", (areaParelelepido * altura))
