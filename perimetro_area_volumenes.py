@@ -39,11 +39,6 @@ class CalcularPerimetro:
         print("El perimetro de su figura es: ", acu, self.medida)
 
 
-hallarPerimetro = CalcularPerimetro()
-
-hallarPerimetro.n_lados()
-
-
 class CalcularAreas:
     def __init__(self, medida: str = "cm²"):
         self.medida = medida
@@ -61,10 +56,23 @@ class CalcularAreas:
     def triangulo(self, base, altura):
         print("Área del triángulo: ", (base * altura) / 2, self.medida)
 
-    def circulo():
-        return
+    def circulo(self, radio):
+        print("Área de un circulo: ", PI * (radio**radio), self.medida)
+
+    def rombo(self, diagonal_mayor, diagonal_menor):
+        print("Área rombo: ", (diagonal_mayor * diagonal_menor) / 2, self.medida)
+
+    def segun_su_apotema_y_lados(self, lados, apotema):
+        print("Área: ", (lados * apotema) / 2, self.medida)
+
+    def trapecio(self, base_mayor, base_menor, altura):
+        print(
+            "Área de un trapecio: ",
+            ((base_mayor + base_menor) / 2) * altura,
+            self.medida,
+        )
 
 
-hallarArea = CalcularAreas()
-
-hallarArea.cuadrado(10)
+class CalcularVolumens:
+    def __init__(self, medida: str = "cm³"):
+        self.medida = medida
